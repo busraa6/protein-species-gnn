@@ -1,0 +1,1116 @@
+{
+ "random": {
+  "composition + logistic": {
+   "family": "sequence",
+   "n_seeds": 1,
+   "test_accuracy_mean": 0.8433333333333334,
+   "test_accuracy_sd": 0.0,
+   "test_macro_f1_mean": 0.8431069759060285,
+   "test_macro_f1_sd": 0.0,
+   "seed_average": {
+    "accuracy": 0.8433333333333334,
+    "macro_f1": 0.8431069759060285,
+    "recall": {
+     "P_falciparum": 0.8933333333333333,
+     "K_pneumoniae": 0.7733333333333333,
+     "M_tuberculosis": 0.84,
+     "H_pylori": 0.8666666666666667
+    },
+    "log_loss": 0.4409911893652336
+   },
+   "val_accuracy_mean": 0.83,
+   "C": 0.3
+  },
+  "dipeptide + logistic": {
+   "family": "sequence",
+   "n_seeds": 1,
+   "test_accuracy_mean": 0.8833333333333333,
+   "test_accuracy_sd": 0.0,
+   "test_macro_f1_mean": 0.8821723141035536,
+   "test_macro_f1_sd": 0.0,
+   "seed_average": {
+    "accuracy": 0.8833333333333333,
+    "macro_f1": 0.8821723141035536,
+    "recall": {
+     "P_falciparum": 0.9733333333333334,
+     "K_pneumoniae": 0.7866666666666666,
+     "M_tuberculosis": 0.88,
+     "H_pylori": 0.8933333333333333
+    },
+    "log_loss": 0.3408113000527607
+   },
+   "val_accuracy_mean": 0.8966666666666666,
+   "C": 0.03
+  },
+  "esm2-35M + logistic": {
+   "family": "esm",
+   "n_seeds": 1,
+   "test_accuracy_mean": 0.93,
+   "test_accuracy_sd": 0.0,
+   "test_macro_f1_mean": 0.9299869377769665,
+   "test_macro_f1_sd": 0.0,
+   "seed_average": {
+    "accuracy": 0.93,
+    "macro_f1": 0.9299869377769665,
+    "recall": {
+     "P_falciparum": 0.9333333333333333,
+     "K_pneumoniae": 0.8933333333333333,
+     "M_tuberculosis": 0.92,
+     "H_pylori": 0.9733333333333334
+    },
+    "log_loss": 0.20241192261495944
+   },
+   "val_accuracy_mean": 0.9333333333333333,
+   "C": 0.03
+  },
+  "esm2-650M + logistic": {
+   "family": "esm",
+   "n_seeds": 1,
+   "test_accuracy_mean": 0.9533333333333334,
+   "test_accuracy_sd": 0.0,
+   "test_macro_f1_mean": 0.9534614925512416,
+   "test_macro_f1_sd": 0.0,
+   "seed_average": {
+    "accuracy": 0.9533333333333334,
+    "macro_f1": 0.9534614925512416,
+    "recall": {
+     "P_falciparum": 0.9733333333333334,
+     "K_pneumoniae": 0.9333333333333333,
+     "M_tuberculosis": 0.9466666666666667,
+     "H_pylori": 0.96
+    },
+    "log_loss": 0.147914076937398
+   },
+   "val_accuracy_mean": 0.96,
+   "C": 0.03
+  },
+  "composition + random forest": {
+   "family": "sequence",
+   "n_seeds": 5,
+   "test_accuracy_mean": 0.8520000000000001,
+   "test_accuracy_sd": 0.008589399151150074,
+   "test_macro_f1_mean": 0.851468030136774,
+   "test_macro_f1_sd": 0.00874359684199421,
+   "seed_average": {
+    "accuracy": 0.8466666666666667,
+    "macro_f1": 0.8461430911430912,
+    "recall": {
+     "P_falciparum": 0.92,
+     "K_pneumoniae": 0.7733333333333333,
+     "M_tuberculosis": 0.8533333333333334,
+     "H_pylori": 0.84
+    },
+    "log_loss": 0.46339755246034126
+   },
+   "val_accuracy_mean": 0.8346666666666668
+  },
+  "dipeptide + random forest": {
+   "family": "sequence",
+   "n_seeds": 5,
+   "test_accuracy_mean": 0.8886666666666667,
+   "test_accuracy_sd": 0.005416025603090628,
+   "test_macro_f1_mean": 0.8882739458700627,
+   "test_macro_f1_sd": 0.00556343604296939,
+   "seed_average": {
+    "accuracy": 0.8866666666666667,
+    "macro_f1": 0.8864904054814456,
+    "recall": {
+     "P_falciparum": 0.92,
+     "K_pneumoniae": 0.8133333333333334,
+     "M_tuberculosis": 0.88,
+     "H_pylori": 0.9333333333333333
+    },
+    "log_loss": 0.5441022812266895
+   },
+   "val_accuracy_mean": 0.8813333333333333
+  },
+  "GCN full": {
+   "family": "gnn",
+   "n_seeds": 5,
+   "test_accuracy_mean": 0.8486666666666667,
+   "test_accuracy_sd": 0.013432961119739923,
+   "test_macro_f1_mean": 0.8480586605054524,
+   "test_macro_f1_sd": 0.013452639017171709,
+   "seed_average": {
+    "accuracy": 0.8633333333333333,
+    "macro_f1": 0.8626110437974832,
+    "recall": {
+     "P_falciparum": 0.9333333333333333,
+     "K_pneumoniae": 0.76,
+     "M_tuberculosis": 0.8133333333333334,
+     "H_pylori": 0.9466666666666667
+    },
+    "log_loss": 0.37376288905242283
+   },
+   "val_accuracy_mean": 0.836,
+   "arch": "GCN",
+   "variant": "full",
+   "best_epoch_mean": 23.2,
+   "seconds_per_run": 24.323760986328125
+  },
+  "GAT full": {
+   "family": "gnn",
+   "n_seeds": 5,
+   "test_accuracy_mean": 0.8606666666666667,
+   "test_accuracy_sd": 0.008273115763993899,
+   "test_macro_f1_mean": 0.8602279549427838,
+   "test_macro_f1_sd": 0.008243946689286416,
+   "seed_average": {
+    "accuracy": 0.8766666666666667,
+    "macro_f1": 0.8758652366488596,
+    "recall": {
+     "P_falciparum": 0.9733333333333334,
+     "K_pneumoniae": 0.7733333333333333,
+     "M_tuberculosis": 0.8266666666666667,
+     "H_pylori": 0.9333333333333333
+    },
+    "log_loss": 0.38203281150504137
+   },
+   "val_accuracy_mean": 0.826,
+   "arch": "GAT",
+   "variant": "full",
+   "best_epoch_mean": 29.2,
+   "seconds_per_run": 41.330280494689944
+  },
+  "GIN full": {
+   "family": "gnn",
+   "n_seeds": 5,
+   "test_accuracy_mean": 0.8406666666666667,
+   "test_accuracy_sd": 0.00388730126323021,
+   "test_macro_f1_mean": 0.8398774582467221,
+   "test_macro_f1_sd": 0.0036368296196966836,
+   "seed_average": {
+    "accuracy": 0.8633333333333333,
+    "macro_f1": 0.8630670268220978,
+    "recall": {
+     "P_falciparum": 0.92,
+     "K_pneumoniae": 0.7733333333333333,
+     "M_tuberculosis": 0.8666666666666667,
+     "H_pylori": 0.8933333333333333
+    },
+    "log_loss": 0.3959520306909133
+   },
+   "val_accuracy_mean": 0.8219999999999998,
+   "arch": "GIN",
+   "variant": "full",
+   "best_epoch_mean": 16.0,
+   "seconds_per_run": 17.818801736831666
+  },
+  "GCN no_edges": {
+   "family": "gnn",
+   "n_seeds": 5,
+   "test_accuracy_mean": 0.8046666666666666,
+   "test_accuracy_sd": 0.020176994600562072,
+   "test_macro_f1_mean": 0.8017925064841801,
+   "test_macro_f1_sd": 0.02061858345151287,
+   "seed_average": {
+    "accuracy": 0.8066666666666666,
+    "macro_f1": 0.8038456371368136,
+    "recall": {
+     "P_falciparum": 0.9333333333333333,
+     "K_pneumoniae": 0.6266666666666667,
+     "M_tuberculosis": 0.8666666666666667,
+     "H_pylori": 0.8
+    },
+    "log_loss": 0.49083126660899834
+   },
+   "val_accuracy_mean": 0.7979999999999999,
+   "arch": "GCN",
+   "variant": "no_edges",
+   "best_epoch_mean": 65.4,
+   "seconds_per_run": 36.32346920967102
+  },
+  "GAT no_edges": {
+   "family": "gnn",
+   "n_seeds": 5,
+   "test_accuracy_mean": 0.8053333333333332,
+   "test_accuracy_sd": 0.012578641509408801,
+   "test_macro_f1_mean": 0.8022626375278097,
+   "test_macro_f1_sd": 0.012235009819813509,
+   "seed_average": {
+    "accuracy": 0.8033333333333333,
+    "macro_f1": 0.79994344246541,
+    "recall": {
+     "P_falciparum": 0.9066666666666666,
+     "K_pneumoniae": 0.6133333333333333,
+     "M_tuberculosis": 0.8933333333333333,
+     "H_pylori": 0.8
+    },
+    "log_loss": 0.5075639568358237
+   },
+   "val_accuracy_mean": 0.7946666666666666,
+   "arch": "GAT",
+   "variant": "no_edges",
+   "best_epoch_mean": 74.6,
+   "seconds_per_run": 50.66916160583496
+  },
+  "GIN no_edges": {
+   "family": "gnn",
+   "n_seeds": 5,
+   "test_accuracy_mean": 0.7793333333333333,
+   "test_accuracy_sd": 0.004898979485566348,
+   "test_macro_f1_mean": 0.7750873956053268,
+   "test_macro_f1_sd": 0.005725008944147976,
+   "seed_average": {
+    "accuracy": 0.7766666666666666,
+    "macro_f1": 0.7725537695940047,
+    "recall": {
+     "P_falciparum": 0.92,
+     "K_pneumoniae": 0.6133333333333333,
+     "M_tuberculosis": 0.8666666666666667,
+     "H_pylori": 0.7066666666666667
+    },
+    "log_loss": 0.5230321449190134
+   },
+   "val_accuracy_mean": 0.784,
+   "arch": "GIN",
+   "variant": "no_edges",
+   "best_epoch_mean": 56.6,
+   "seconds_per_run": 29.588154315948486
+  },
+  "GCN chain": {
+   "family": "gnn",
+   "n_seeds": 5,
+   "test_accuracy_mean": 0.8413333333333334,
+   "test_accuracy_sd": 0.003399346342395203,
+   "test_macro_f1_mean": 0.840167273445313,
+   "test_macro_f1_sd": 0.003379969401693934,
+   "seed_average": {
+    "accuracy": 0.8633333333333333,
+    "macro_f1": 0.8626815648089349,
+    "recall": {
+     "P_falciparum": 0.9333333333333333,
+     "K_pneumoniae": 0.76,
+     "M_tuberculosis": 0.8533333333333334,
+     "H_pylori": 0.9066666666666666
+    },
+    "log_loss": 0.39790518763004656
+   },
+   "val_accuracy_mean": 0.8306666666666667,
+   "arch": "GCN",
+   "variant": "chain",
+   "best_epoch_mean": 42.8,
+   "seconds_per_run": 28.540696573257446
+  },
+  "GAT chain": {
+   "family": "gnn",
+   "n_seeds": 5,
+   "test_accuracy_mean": 0.8379999999999999,
+   "test_accuracy_sd": 0.007483314773547875,
+   "test_macro_f1_mean": 0.8370721858966949,
+   "test_macro_f1_sd": 0.006728543849385121,
+   "seed_average": {
+    "accuracy": 0.8666666666666667,
+    "macro_f1": 0.8660883105659458,
+    "recall": {
+     "P_falciparum": 0.9333333333333333,
+     "K_pneumoniae": 0.7733333333333333,
+     "M_tuberculosis": 0.8666666666666667,
+     "H_pylori": 0.8933333333333333
+    },
+    "log_loss": 0.4156056723814865
+   },
+   "val_accuracy_mean": 0.8146666666666667,
+   "arch": "GAT",
+   "variant": "chain",
+   "best_epoch_mean": 42.6,
+   "seconds_per_run": 35.50241231918335
+  },
+  "GIN chain": {
+   "family": "gnn",
+   "n_seeds": 5,
+   "test_accuracy_mean": 0.818,
+   "test_accuracy_sd": 0.017838784213679543,
+   "test_macro_f1_mean": 0.8165488616419003,
+   "test_macro_f1_sd": 0.018110351777829773,
+   "seed_average": {
+    "accuracy": 0.8466666666666667,
+    "macro_f1": 0.8462761768390907,
+    "recall": {
+     "P_falciparum": 0.92,
+     "K_pneumoniae": 0.76,
+     "M_tuberculosis": 0.84,
+     "H_pylori": 0.8666666666666667
+    },
+    "log_loss": 0.4078864862980845
+   },
+   "val_accuracy_mean": 0.8146666666666667,
+   "arch": "GIN",
+   "variant": "chain",
+   "best_epoch_mean": 36.0,
+   "seconds_per_run": 23.1077898979187
+  },
+  "GCN geometry": {
+   "family": "gnn",
+   "n_seeds": 5,
+   "test_accuracy_mean": 0.4366666666666667,
+   "test_accuracy_sd": 0.016193277068654827,
+   "test_macro_f1_mean": 0.4293248166312697,
+   "test_macro_f1_sd": 0.018304369671961352,
+   "seed_average": {
+    "accuracy": 0.47,
+    "macro_f1": 0.46576217654527424,
+    "recall": {
+     "P_falciparum": 0.6266666666666667,
+     "K_pneumoniae": 0.4,
+     "M_tuberculosis": 0.49333333333333335,
+     "H_pylori": 0.36
+    },
+    "log_loss": 1.2226409922650943
+   },
+   "val_accuracy_mean": 0.45133333333333325,
+   "arch": "GCN",
+   "variant": "geometry",
+   "best_epoch_mean": 62.6,
+   "seconds_per_run": 45.18445949554443
+  },
+  "GAT geometry": {
+   "family": "gnn",
+   "n_seeds": 5,
+   "test_accuracy_mean": 0.434,
+   "test_accuracy_sd": 0.024621580416825842,
+   "test_macro_f1_mean": 0.42466925754694546,
+   "test_macro_f1_sd": 0.031111148572668158,
+   "seed_average": {
+    "accuracy": 0.4533333333333333,
+    "macro_f1": 0.44939399795401125,
+    "recall": {
+     "P_falciparum": 0.6133333333333333,
+     "K_pneumoniae": 0.3333333333333333,
+     "M_tuberculosis": 0.4533333333333333,
+     "H_pylori": 0.41333333333333333
+    },
+    "log_loss": 1.2314711430854408
+   },
+   "val_accuracy_mean": 0.4726666666666667,
+   "arch": "GAT",
+   "variant": "geometry",
+   "best_epoch_mean": 74.8,
+   "seconds_per_run": 74.82130637168885
+  },
+  "GIN geometry": {
+   "family": "gnn",
+   "n_seeds": 5,
+   "test_accuracy_mean": 0.442,
+   "test_accuracy_sd": 0.016812693617224657,
+   "test_macro_f1_mean": 0.4306566520334588,
+   "test_macro_f1_sd": 0.023785188928036664,
+   "seed_average": {
+    "accuracy": 0.5,
+    "macro_f1": 0.4959424378438463,
+    "recall": {
+     "P_falciparum": 0.6666666666666666,
+     "K_pneumoniae": 0.44,
+     "M_tuberculosis": 0.4666666666666667,
+     "H_pylori": 0.4266666666666667
+    },
+    "log_loss": 1.227558422888419
+   },
+   "val_accuracy_mean": 0.44799999999999995,
+   "arch": "GIN",
+   "variant": "geometry",
+   "best_epoch_mean": 50.2,
+   "seconds_per_run": 31.086344289779664
+  },
+  "GCN full_geo": {
+   "family": "gnn",
+   "n_seeds": 5,
+   "test_accuracy_mean": 0.8453333333333333,
+   "test_accuracy_sd": 0.01939071942966529,
+   "test_macro_f1_mean": 0.8444774774328033,
+   "test_macro_f1_sd": 0.020909758197106578,
+   "seed_average": {
+    "accuracy": 0.87,
+    "macro_f1": 0.8700042057197789,
+    "recall": {
+     "P_falciparum": 0.9333333333333333,
+     "K_pneumoniae": 0.8133333333333334,
+     "M_tuberculosis": 0.8266666666666667,
+     "H_pylori": 0.9066666666666666
+    },
+    "log_loss": 0.40822296910087064
+   },
+   "val_accuracy_mean": 0.8300000000000001,
+   "arch": "GCN",
+   "variant": "full_geo",
+   "best_epoch_mean": 27.8,
+   "seconds_per_run": 28.216692543029787
+  },
+  "GAT full_geo": {
+   "family": "gnn",
+   "n_seeds": 5,
+   "test_accuracy_mean": 0.8426666666666666,
+   "test_accuracy_sd": 0.012543258481484541,
+   "test_macro_f1_mean": 0.8415259847970822,
+   "test_macro_f1_sd": 0.012490250403878944,
+   "seed_average": {
+    "accuracy": 0.8566666666666667,
+    "macro_f1": 0.8555036367536368,
+    "recall": {
+     "P_falciparum": 0.9466666666666667,
+     "K_pneumoniae": 0.7333333333333333,
+     "M_tuberculosis": 0.8666666666666667,
+     "H_pylori": 0.88
+    },
+    "log_loss": 0.3848665077879042
+   },
+   "val_accuracy_mean": 0.8293333333333333,
+   "arch": "GAT",
+   "variant": "full_geo",
+   "best_epoch_mean": 30.2,
+   "seconds_per_run": 42.37232646942139
+  },
+  "GIN full_geo": {
+   "family": "gnn",
+   "n_seeds": 5,
+   "test_accuracy_mean": 0.8333333333333334,
+   "test_accuracy_sd": 0.01095445115010334,
+   "test_macro_f1_mean": 0.8321498259245441,
+   "test_macro_f1_sd": 0.011449109691946699,
+   "seed_average": {
+    "accuracy": 0.8666666666666667,
+    "macro_f1": 0.8660915758728084,
+    "recall": {
+     "P_falciparum": 0.9333333333333333,
+     "K_pneumoniae": 0.76,
+     "M_tuberculosis": 0.8666666666666667,
+     "H_pylori": 0.9066666666666666
+    },
+    "log_loss": 0.4061210959935186
+   },
+   "val_accuracy_mean": 0.8253333333333334,
+   "arch": "GIN",
+   "variant": "full_geo",
+   "best_epoch_mean": 22.2,
+   "seconds_per_run": 20.625864887237547
+  },
+  "GNN ensemble (GCN, GAT, GIN full)": {
+   "family": "ensemble",
+   "n_seeds": 1,
+   "test_accuracy_mean": 0.8633333333333333,
+   "test_accuracy_sd": 0.0,
+   "test_macro_f1_mean": 0.8626110437974832,
+   "test_macro_f1_sd": 0.0,
+   "seed_average": {
+    "accuracy": 0.8633333333333333,
+    "macro_f1": 0.8626110437974832,
+    "recall": {
+     "P_falciparum": 0.9333333333333333,
+     "K_pneumoniae": 0.76,
+     "M_tuberculosis": 0.8133333333333334,
+     "H_pylori": 0.9466666666666667
+    },
+    "log_loss": 0.37376288905242283
+   },
+   "val_accuracy_mean": 0.8566666666666667,
+   "weights": {
+    "GCN full": 1.0,
+    "GAT full": 6.346117355607152e-17,
+    "GIN full": 8.556441538145725e-32
+   }
+  },
+  "all-model ensemble": {
+   "family": "ensemble",
+   "n_seeds": 1,
+   "test_accuracy_mean": 0.9533333333333334,
+   "test_accuracy_sd": 0.0,
+   "test_macro_f1_mean": 0.9534614925512416,
+   "test_macro_f1_sd": 0.0,
+   "seed_average": {
+    "accuracy": 0.9533333333333334,
+    "macro_f1": 0.9534614925512416,
+    "recall": {
+     "P_falciparum": 0.9733333333333334,
+     "K_pneumoniae": 0.9333333333333333,
+     "M_tuberculosis": 0.9466666666666667,
+     "H_pylori": 0.96
+    },
+    "log_loss": 0.14738606996484815
+   },
+   "val_accuracy_mean": 0.96,
+   "weights": {
+    "composition + random forest": 1.0196944078950836e-15,
+    "esm2-650M + logistic": 0.9840229191227319,
+    "GCN full": 6.60984496377412e-110,
+    "GAT full": 1.0126025606470013e-59,
+    "GIN full": 1.9596494100190306e-72,
+    "GIN full_geo": 0.01597708087726724
+   }
+  }
+ },
+ "homology": {
+  "composition + logistic": {
+   "family": "sequence",
+   "n_seeds": 1,
+   "test_accuracy_mean": 0.8614232209737828,
+   "test_accuracy_sd": 0.0,
+   "test_macro_f1_mean": 0.8599659154854421,
+   "test_macro_f1_sd": 0.0,
+   "seed_average": {
+    "accuracy": 0.8614232209737828,
+    "macro_f1": 0.8599659154854421,
+    "recall": {
+     "P_falciparum": 0.9142857142857143,
+     "K_pneumoniae": 0.8813559322033898,
+     "M_tuberculosis": 0.8571428571428571,
+     "H_pylori": 0.7941176470588235
+    },
+    "log_loss": 0.4541885475393771
+   },
+   "val_accuracy_mean": 0.8264150943396227,
+   "C": 0.1
+  },
+  "dipeptide + logistic": {
+   "family": "sequence",
+   "n_seeds": 1,
+   "test_accuracy_mean": 0.9063670411985019,
+   "test_accuracy_sd": 0.0,
+   "test_macro_f1_mean": 0.905091199909203,
+   "test_macro_f1_sd": 0.0,
+   "seed_average": {
+    "accuracy": 0.9063670411985019,
+    "macro_f1": 0.905091199909203,
+    "recall": {
+     "P_falciparum": 0.9428571428571428,
+     "K_pneumoniae": 0.8983050847457628,
+     "M_tuberculosis": 0.9142857142857143,
+     "H_pylori": 0.8676470588235294
+    },
+    "log_loss": 0.3419337786519165
+   },
+   "val_accuracy_mean": 0.9018867924528302,
+   "C": 0.01
+  },
+  "esm2-35M + logistic": {
+   "family": "esm",
+   "n_seeds": 1,
+   "test_accuracy_mean": 0.9325842696629213,
+   "test_accuracy_sd": 0.0,
+   "test_macro_f1_mean": 0.9313862683516472,
+   "test_macro_f1_sd": 0.0,
+   "seed_average": {
+    "accuracy": 0.9325842696629213,
+    "macro_f1": 0.9313862683516472,
+    "recall": {
+     "P_falciparum": 0.9571428571428572,
+     "K_pneumoniae": 0.9322033898305084,
+     "M_tuberculosis": 0.9428571428571428,
+     "H_pylori": 0.8970588235294118
+    },
+    "log_loss": 0.19526589917184284
+   },
+   "val_accuracy_mean": 0.9320754716981132,
+   "C": 0.03
+  },
+  "esm2-650M + logistic": {
+   "family": "esm",
+   "n_seeds": 1,
+   "test_accuracy_mean": 0.9588014981273408,
+   "test_accuracy_sd": 0.0,
+   "test_macro_f1_mean": 0.9578331683304458,
+   "test_macro_f1_sd": 0.0,
+   "seed_average": {
+    "accuracy": 0.9588014981273408,
+    "macro_f1": 0.9578331683304458,
+    "recall": {
+     "P_falciparum": 0.9714285714285714,
+     "K_pneumoniae": 0.9661016949152542,
+     "M_tuberculosis": 0.9428571428571428,
+     "H_pylori": 0.9558823529411765
+    },
+    "log_loss": 0.10847704532330593
+   },
+   "val_accuracy_mean": 0.9660377358490566,
+   "C": 0.03
+  },
+  "composition + random forest": {
+   "family": "sequence",
+   "n_seeds": 5,
+   "test_accuracy_mean": 0.8629213483146068,
+   "test_accuracy_sd": 0.00965101028219113,
+   "test_macro_f1_mean": 0.8622060245847714,
+   "test_macro_f1_sd": 0.009678486072869972,
+   "seed_average": {
+    "accuracy": 0.8539325842696629,
+    "macro_f1": 0.8533702571525579,
+    "recall": {
+     "P_falciparum": 0.9,
+     "K_pneumoniae": 0.9152542372881356,
+     "M_tuberculosis": 0.8428571428571429,
+     "H_pylori": 0.7647058823529411
+    },
+    "log_loss": 0.46836213821145634
+   },
+   "val_accuracy_mean": 0.8596226415094339
+  },
+  "dipeptide + random forest": {
+   "family": "sequence",
+   "n_seeds": 5,
+   "test_accuracy_mean": 0.900374531835206,
+   "test_accuracy_sd": 0.006530185683207017,
+   "test_macro_f1_mean": 0.9000805381598956,
+   "test_macro_f1_sd": 0.006309930026905669,
+   "seed_average": {
+    "accuracy": 0.9026217228464419,
+    "macro_f1": 0.9021087356226498,
+    "recall": {
+     "P_falciparum": 0.9,
+     "K_pneumoniae": 0.9322033898305084,
+     "M_tuberculosis": 0.8714285714285714,
+     "H_pylori": 0.9117647058823529
+    },
+    "log_loss": 0.5397239275736037
+   },
+   "val_accuracy_mean": 0.879245283018868
+  },
+  "GCN full": {
+   "family": "gnn",
+   "n_seeds": 5,
+   "test_accuracy_mean": 0.8576779026217229,
+   "test_accuracy_sd": 0.008540639888383076,
+   "test_macro_f1_mean": 0.8560683659835984,
+   "test_macro_f1_sd": 0.008807664800089933,
+   "seed_average": {
+    "accuracy": 0.8801498127340824,
+    "macro_f1": 0.8795533207162913,
+    "recall": {
+     "P_falciparum": 0.8857142857142857,
+     "K_pneumoniae": 0.9152542372881356,
+     "M_tuberculosis": 0.8714285714285714,
+     "H_pylori": 0.8529411764705882
+    },
+    "log_loss": 0.3983044610827392
+   },
+   "val_accuracy_mean": 0.8316981132075473,
+   "arch": "GCN",
+   "variant": "full",
+   "best_epoch_mean": 23.8,
+   "seconds_per_run": 26.610607814788818
+  },
+  "GAT full": {
+   "family": "gnn",
+   "n_seeds": 5,
+   "test_accuracy_mean": 0.8546816479400748,
+   "test_accuracy_sd": 0.005504471332097043,
+   "test_macro_f1_mean": 0.8527869442155763,
+   "test_macro_f1_sd": 0.00526274207405429,
+   "seed_average": {
+    "accuracy": 0.8764044943820225,
+    "macro_f1": 0.8747109929837285,
+    "recall": {
+     "P_falciparum": 0.9285714285714286,
+     "K_pneumoniae": 0.8813559322033898,
+     "M_tuberculosis": 0.8857142857142857,
+     "H_pylori": 0.8088235294117647
+    },
+    "log_loss": 0.4291175053385431
+   },
+   "val_accuracy_mean": 0.8188679245283019,
+   "arch": "GAT",
+   "variant": "full",
+   "best_epoch_mean": 19.6,
+   "seconds_per_run": 35.08282060623169
+  },
+  "GIN full": {
+   "family": "gnn",
+   "n_seeds": 5,
+   "test_accuracy_mean": 0.8352059925093632,
+   "test_accuracy_sd": 0.0170812797767661,
+   "test_macro_f1_mean": 0.83208539734546,
+   "test_macro_f1_sd": 0.018615275945513318,
+   "seed_average": {
+    "accuracy": 0.8576779026217228,
+    "macro_f1": 0.855283655934403,
+    "recall": {
+     "P_falciparum": 0.9142857142857143,
+     "K_pneumoniae": 0.8305084745762712,
+     "M_tuberculosis": 0.8857142857142857,
+     "H_pylori": 0.7941176470588235
+    },
+    "log_loss": 0.40895773319865425
+   },
+   "val_accuracy_mean": 0.8158490566037736,
+   "arch": "GIN",
+   "variant": "full",
+   "best_epoch_mean": 18.8,
+   "seconds_per_run": 19.48658604621887
+  },
+  "GCN no_edges": {
+   "family": "gnn",
+   "n_seeds": 5,
+   "test_accuracy_mean": 0.8247191011235955,
+   "test_accuracy_sd": 0.010433249645830788,
+   "test_macro_f1_mean": 0.8194940563491695,
+   "test_macro_f1_sd": 0.012400667495689341,
+   "seed_average": {
+    "accuracy": 0.8426966292134831,
+    "macro_f1": 0.8391266994115971,
+    "recall": {
+     "P_falciparum": 0.8857142857142857,
+     "K_pneumoniae": 0.7627118644067796,
+     "M_tuberculosis": 0.9142857142857143,
+     "H_pylori": 0.7941176470588235
+    },
+    "log_loss": 0.4848649294903383
+   },
+   "val_accuracy_mean": 0.7758490566037736,
+   "arch": "GCN",
+   "variant": "no_edges",
+   "best_epoch_mean": 74.4,
+   "seconds_per_run": 40.82002592086792
+  },
+  "GAT no_edges": {
+   "family": "gnn",
+   "n_seeds": 5,
+   "test_accuracy_mean": 0.8149812734082398,
+   "test_accuracy_sd": 0.013103262685045651,
+   "test_macro_f1_mean": 0.8080466356127042,
+   "test_macro_f1_sd": 0.013598164256058955,
+   "seed_average": {
+    "accuracy": 0.8202247191011236,
+    "macro_f1": 0.8138583140494837,
+    "recall": {
+     "P_falciparum": 0.9,
+     "K_pneumoniae": 0.7627118644067796,
+     "M_tuberculosis": 0.9428571428571428,
+     "H_pylori": 0.6617647058823529
+    },
+    "log_loss": 0.5196783081228129
+   },
+   "val_accuracy_mean": 0.7486792452830188,
+   "arch": "GAT",
+   "variant": "no_edges",
+   "best_epoch_mean": 75.8,
+   "seconds_per_run": 52.93839282989502
+  },
+  "GIN no_edges": {
+   "family": "gnn",
+   "n_seeds": 5,
+   "test_accuracy_mean": 0.8247191011235955,
+   "test_accuracy_sd": 0.006443689338608725,
+   "test_macro_f1_mean": 0.8215682647472233,
+   "test_macro_f1_sd": 0.006169031512984183,
+   "seed_average": {
+    "accuracy": 0.8202247191011236,
+    "macro_f1": 0.8169363466360561,
+    "recall": {
+     "P_falciparum": 0.8857142857142857,
+     "K_pneumoniae": 0.7627118644067796,
+     "M_tuberculosis": 0.8714285714285714,
+     "H_pylori": 0.75
+    },
+    "log_loss": 0.4964336653621645
+   },
+   "val_accuracy_mean": 0.7660377358490568,
+   "arch": "GIN",
+   "variant": "no_edges",
+   "best_epoch_mean": 75.6,
+   "seconds_per_run": 37.57452597618103
+  },
+  "GCN chain": {
+   "family": "gnn",
+   "n_seeds": 5,
+   "test_accuracy_mean": 0.854681647940075,
+   "test_accuracy_sd": 0.01170074857813731,
+   "test_macro_f1_mean": 0.8517955501775308,
+   "test_macro_f1_sd": 0.012661009397692897,
+   "seed_average": {
+    "accuracy": 0.8576779026217228,
+    "macro_f1": 0.8551868418308831,
+    "recall": {
+     "P_falciparum": 0.9142857142857143,
+     "K_pneumoniae": 0.8135593220338984,
+     "M_tuberculosis": 0.8857142857142857,
+     "H_pylori": 0.8088235294117647
+    },
+    "log_loss": 0.3834696422506101
+   },
+   "val_accuracy_mean": 0.8392452830188679,
+   "arch": "GCN",
+   "variant": "chain",
+   "best_epoch_mean": 63.0,
+   "seconds_per_run": 37.885654544830324
+  },
+  "GAT chain": {
+   "family": "gnn",
+   "n_seeds": 5,
+   "test_accuracy_mean": 0.847940074906367,
+   "test_accuracy_sd": 0.0139333896911897,
+   "test_macro_f1_mean": 0.8453507903356847,
+   "test_macro_f1_sd": 0.015449138044590362,
+   "seed_average": {
+    "accuracy": 0.850187265917603,
+    "macro_f1": 0.8479082146823862,
+    "recall": {
+     "P_falciparum": 0.8857142857142857,
+     "K_pneumoniae": 0.7966101694915254,
+     "M_tuberculosis": 0.8714285714285714,
+     "H_pylori": 0.8382352941176471
+    },
+    "log_loss": 0.4124905720241852
+   },
+   "val_accuracy_mean": 0.8354716981132075,
+   "arch": "GAT",
+   "variant": "chain",
+   "best_epoch_mean": 49.4,
+   "seconds_per_run": 40.87216167449951
+  },
+  "GIN chain": {
+   "family": "gnn",
+   "n_seeds": 5,
+   "test_accuracy_mean": 0.8441947565543071,
+   "test_accuracy_sd": 0.015277961089416574,
+   "test_macro_f1_mean": 0.8404349125660033,
+   "test_macro_f1_sd": 0.01657423137992729,
+   "seed_average": {
+    "accuracy": 0.8651685393258427,
+    "macro_f1": 0.8621707801957713,
+    "recall": {
+     "P_falciparum": 0.9142857142857143,
+     "K_pneumoniae": 0.7966101694915254,
+     "M_tuberculosis": 0.9,
+     "H_pylori": 0.8382352941176471
+    },
+    "log_loss": 0.3970504427219959
+   },
+   "val_accuracy_mean": 0.828679245283019,
+   "arch": "GIN",
+   "variant": "chain",
+   "best_epoch_mean": 31.6,
+   "seconds_per_run": 22.30488815307617
+  },
+  "GCN geometry": {
+   "family": "gnn",
+   "n_seeds": 5,
+   "test_accuracy_mean": 0.4426966292134832,
+   "test_accuracy_sd": 0.01973324325441123,
+   "test_macro_f1_mean": 0.42295292934479767,
+   "test_macro_f1_sd": 0.013375884931084396,
+   "seed_average": {
+    "accuracy": 0.4606741573033708,
+    "macro_f1": 0.44841570219223664,
+    "recall": {
+     "P_falciparum": 0.6857142857142857,
+     "K_pneumoniae": 0.3220338983050847,
+     "M_tuberculosis": 0.4857142857142857,
+     "H_pylori": 0.3235294117647059
+    },
+    "log_loss": 1.197837617833427
+   },
+   "val_accuracy_mean": 0.4226415094339623,
+   "arch": "GCN",
+   "variant": "geometry",
+   "best_epoch_mean": 51.8,
+   "seconds_per_run": 40.791553592681886
+  },
+  "GAT geometry": {
+   "family": "gnn",
+   "n_seeds": 5,
+   "test_accuracy_mean": 0.4307116104868913,
+   "test_accuracy_sd": 0.01623931339975939,
+   "test_macro_f1_mean": 0.4160840166714834,
+   "test_macro_f1_sd": 0.01893231027210734,
+   "seed_average": {
+    "accuracy": 0.4794007490636704,
+    "macro_f1": 0.47042015784185087,
+    "recall": {
+     "P_falciparum": 0.7,
+     "K_pneumoniae": 0.4406779661016949,
+     "M_tuberculosis": 0.42857142857142855,
+     "H_pylori": 0.3382352941176471
+    },
+    "log_loss": 1.190363576092408
+   },
+   "val_accuracy_mean": 0.4067924528301886,
+   "arch": "GAT",
+   "variant": "geometry",
+   "best_epoch_mean": 55.0,
+   "seconds_per_run": 61.91952061653137
+  },
+  "GIN geometry": {
+   "family": "gnn",
+   "n_seeds": 5,
+   "test_accuracy_mean": 0.42771535580524345,
+   "test_accuracy_sd": 0.021371299801778425,
+   "test_macro_f1_mean": 0.41568487572558965,
+   "test_macro_f1_sd": 0.022589844102101107,
+   "seed_average": {
+    "accuracy": 0.4419475655430712,
+    "macro_f1": 0.43411424907981855,
+    "recall": {
+     "P_falciparum": 0.6142857142857143,
+     "K_pneumoniae": 0.3220338983050847,
+     "M_tuberculosis": 0.4714285714285714,
+     "H_pylori": 0.3382352941176471
+    },
+    "log_loss": 1.201141457776919
+   },
+   "val_accuracy_mean": 0.42867924528301893,
+   "arch": "GIN",
+   "variant": "geometry",
+   "best_epoch_mean": 40.4,
+   "seconds_per_run": 28.15892949104309
+  },
+  "GCN full_geo": {
+   "family": "gnn",
+   "n_seeds": 5,
+   "test_accuracy_mean": 0.8614232209737829,
+   "test_accuracy_sd": 0.02170992770964708,
+   "test_macro_f1_mean": 0.8583966631847616,
+   "test_macro_f1_sd": 0.023477995303287907,
+   "seed_average": {
+    "accuracy": 0.8801498127340824,
+    "macro_f1": 0.8787228980805624,
+    "recall": {
+     "P_falciparum": 0.9142857142857143,
+     "K_pneumoniae": 0.864406779661017,
+     "M_tuberculosis": 0.8714285714285714,
+     "H_pylori": 0.8676470588235294
+    },
+    "log_loss": 0.3597130019291182
+   },
+   "val_accuracy_mean": 0.8279245283018868,
+   "arch": "GCN",
+   "variant": "full_geo",
+   "best_epoch_mean": 22.8,
+   "seconds_per_run": 26.219916820526123
+  },
+  "GAT full_geo": {
+   "family": "gnn",
+   "n_seeds": 5,
+   "test_accuracy_mean": 0.8576779026217227,
+   "test_accuracy_sd": 0.016239313399759404,
+   "test_macro_f1_mean": 0.8554973765189923,
+   "test_macro_f1_sd": 0.016302269699620026,
+   "seed_average": {
+    "accuracy": 0.8764044943820225,
+    "macro_f1": 0.8747409249449409,
+    "recall": {
+     "P_falciparum": 0.9285714285714286,
+     "K_pneumoniae": 0.8813559322033898,
+     "M_tuberculosis": 0.8857142857142857,
+     "H_pylori": 0.8088235294117647
+    },
+    "log_loss": 0.3705589840663092
+   },
+   "val_accuracy_mean": 0.8226415094339623,
+   "arch": "GAT",
+   "variant": "full_geo",
+   "best_epoch_mean": 23.2,
+   "seconds_per_run": 38.04631543159485
+  },
+  "GIN full_geo": {
+   "family": "gnn",
+   "n_seeds": 5,
+   "test_accuracy_mean": 0.853183520599251,
+   "test_accuracy_sd": 0.016135325264822475,
+   "test_macro_f1_mean": 0.8500966052798663,
+   "test_macro_f1_sd": 0.016526204258602104,
+   "seed_average": {
+    "accuracy": 0.8838951310861424,
+    "macro_f1": 0.8824747899159664,
+    "recall": {
+     "P_falciparum": 0.9142857142857143,
+     "K_pneumoniae": 0.8813559322033898,
+     "M_tuberculosis": 0.9,
+     "H_pylori": 0.8382352941176471
+    },
+    "log_loss": 0.3564087706245787
+   },
+   "val_accuracy_mean": 0.8279245283018868,
+   "arch": "GIN",
+   "variant": "full_geo",
+   "best_epoch_mean": 18.4,
+   "seconds_per_run": 19.50844802856445
+  },
+  "GNN ensemble (GCN, GAT, GIN full)": {
+   "family": "ensemble",
+   "n_seeds": 1,
+   "test_accuracy_mean": 0.8764044943820225,
+   "test_accuracy_sd": 0.0,
+   "test_macro_f1_mean": 0.8757534946356129,
+   "test_macro_f1_sd": 0.0,
+   "seed_average": {
+    "accuracy": 0.8764044943820225,
+    "macro_f1": 0.8757534946356129,
+    "recall": {
+     "P_falciparum": 0.8857142857142857,
+     "K_pneumoniae": 0.9152542372881356,
+     "M_tuberculosis": 0.8714285714285714,
+     "H_pylori": 0.8382352941176471
+    },
+    "log_loss": 0.39668190525935204
+   },
+   "val_accuracy_mean": 0.8377358490566038,
+   "weights": {
+    "GCN full": 0.9196935763022616,
+    "GAT full": 1.8890096140542425e-15,
+    "GIN full": 0.08030642369773677
+   }
+  },
+  "all-model ensemble": {
+   "family": "ensemble",
+   "n_seeds": 1,
+   "test_accuracy_mean": 0.9588014981273408,
+   "test_accuracy_sd": 0.0,
+   "test_macro_f1_mean": 0.9578331683304458,
+   "test_macro_f1_sd": 0.0,
+   "seed_average": {
+    "accuracy": 0.9588014981273408,
+    "macro_f1": 0.9578331683304458,
+    "recall": {
+     "P_falciparum": 0.9714285714285714,
+     "K_pneumoniae": 0.9661016949152542,
+     "M_tuberculosis": 0.9428571428571428,
+     "H_pylori": 0.9558823529411765
+    },
+    "log_loss": 0.1084770453233058
+   },
+   "val_accuracy_mean": 0.9660377358490566,
+   "weights": {
+    "composition + random forest": 4.6375280686013214e-48,
+    "esm2-650M + logistic": 1.0,
+    "GCN full": 8.47994142000982e-17,
+    "GAT full": 1.108184707672368e-36,
+    "GIN full": 1.8594043098580518e-27,
+    "GIN full_geo": 3.3000481541275073e-53
+   }
+  }
+ },
+ "info": {
+  "identity": {
+   "clusters": {
+    "n": 1845,
+    "singletons": 1757,
+    "largest": 24,
+    "proteins_in_multi_member_clusters": 243,
+    "clusters_with_two_or_more_species": 27
+   },
+   "random": {
+    "test_with_train_hit": 0.2733333333333333,
+    "test_identity_ge_0.3": 0.20666666666666667,
+    "test_identity_ge_0.5": 0.06666666666666667,
+    "median_identity_of_hits": 0.351500004529953
+   },
+   "homology": {
+    "test_with_train_hit": 0.20599250936329588,
+    "test_identity_ge_0.3": 0.12359550561797752,
+    "test_identity_ge_0.5": 0.026217228464419477,
+    "median_identity_of_hits": 0.31299999356269836
+   }
+  },
+  "seeds": 5,
+  "device": "cuda",
+  "minutes": 92.58916391531626,
+  "species": [
+   "P_falciparum",
+   "K_pneumoniae",
+   "M_tuberculosis",
+   "H_pylori"
+  ],
+  "test_size": {
+   "random": 300,
+   "homology": 267
+  }
+ }
+}

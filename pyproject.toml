@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "protein-gnn"
+version = "1.0.0"
+description = "Species-level protein classification from AlphaFold structures: GNNs against composition and protein language-model baselines"
+requires-python = ">=3.10"
+license = "MIT"
+authors = [{ name = "Büşra Şahin" }, { name = "Gonca Kaplan" }]
+
+[tool.setuptools.packages.find]
+where = ["src"]

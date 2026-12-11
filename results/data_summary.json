@@ -1,0 +1,21 @@
+{
+ "proteins": 2000,
+ "missing": [],
+ "per_species": {
+  "P_falciparum": 500,
+  "K_pneumoniae": 500,
+  "M_tuberculosis": 500,
+  "H_pylori": 500
+ },
+ "model_versions": {
+  "v6": 2000
+ },
+ "length_median": 277.5,
+ "length_range": [
+  21,
+  2605
+ ],
+ "mean_plddt_median": 89.19102478027344,
+ "share_mean_plddt_above_70": 0.9955,
+ "unknown_residues": 0
+}
