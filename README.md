@@ -252,7 +252,7 @@ docs/figures/              figures in this README
 
 ## Authors
 
-Büşra Şahin and Gonca Kaplan. The original project was a team assignment for YZV 413E at Istanbul Technical
+[Büşra Şahin](https://github.com/busraa6) and [Gonca Kaplan](https://github.com/itu-itis23-kaplang22). The original project was a team assignment for YZV 413E at Istanbul Technical
 University; the rebuild was done by Büşra Şahin.
 
 ## License
