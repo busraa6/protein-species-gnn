@@ -1,6 +1,6 @@
 """Train/validation/test splits.
 
-random    stratified by species, as in the original project
+random    stratified by species
 homology  MMseqs2 clusters at 30% sequence identity are kept on one side of the split, so no test protein
           has a close relative in training (StratifiedGroupKFold keeps the species balance roughly equal)
 """

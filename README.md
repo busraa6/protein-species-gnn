@@ -5,10 +5,8 @@ This project classifies 2,000 AlphaFold structures from four pathogens (500 each
 and tests what the models actually use by comparing them with sequence-only baselines and with graphs that
 remove either the 3D contacts or the amino-acid identities.
 
-- Original project: fall 2025, YZV 413E Graph Theory and Algorithms, Istanbul Technical University,
-  by Büşra Şahin and Gonca Kaplan.
-- Rebuilt: December 2026. The rebuild adds sequence baselines and controls, a homology-aware split, and makes
-  every number reproducible from this repository.
+- Course project of YZV 413E Graph Theory and Algorithms, Istanbul Technical University (fall 2025), by
+  Büşra Şahin and Gonca Kaplan; this version dates from December 2026.
 
 ## Result in one paragraph
 
@@ -45,7 +43,7 @@ Structure Database in 2024*, Nucleic Acids Research 52 (2024).
 
 ### Graphs
 
-- Each protein becomes a graph of its C-alpha atoms. As in the original project, only residues with pLDDT of 70
+- Each protein becomes a graph of its C-alpha atoms. Only residues with pLDDT of 70
   or higher become nodes, so low-confidence regions (mostly disordered loops) are left out.
 - Edges join residues whose C-alpha atoms are closer than 8 Å.
 - Node features are a one-hot amino-acid vector (20) and pLDDT / 100.
@@ -54,7 +52,7 @@ Five graph variants test what the GNNs rely on. All variants use the same nodes 
 
 | Variant | Edges | Node features | Question it answers |
 |---|---|---|---|
-| `full` | 8 Å contacts | amino acid, pLDDT | the original setup |
+| `full` | 8 Å contacts | amino acid, pLDDT | the base setup |
 | `no_edges` | none | amino acid, pLDDT | how far does composition alone get a GNN? |
 | `chain` | sequence neighbours only | amino acid, pLDDT | do 3D contacts add anything over the chain? |
 | `geometry` | 8 Å contacts | 8 geometric features, no amino acid | is there species signal in the shape alone? |
@@ -108,9 +106,9 @@ Test accuracy (%), mean ± standard deviation over 5 seeds. Models without a sta
 | dipeptide composition, random forest | 88.9 ± 0.5 | 90.0 ± 0.7 |
 | ESM-2 35M embedding, logistic regression | 93.0 | 93.3 |
 | **ESM-2 650M embedding, logistic regression** | **95.3** | **95.9** |
-| GCN, original features | 84.9 ± 1.3 | 85.8 ± 0.9 |
-| GAT, original features | 86.1 ± 0.8 | 85.5 ± 0.6 |
-| GIN, original features | 84.1 ± 0.4 | 83.5 ± 1.7 |
+| GCN, base features | 84.9 ± 1.3 | 85.8 ± 0.9 |
+| GAT, base features | 86.1 ± 0.8 | 85.5 ± 0.6 |
+| GIN, base features | 84.1 ± 0.4 | 83.5 ± 1.7 |
 | GIN, with geometry features | 83.3 ± 1.1 | 85.3 ± 1.6 |
 | ensemble of the three GNNs | 86.3 | 87.6 |
 | ensemble of all model types | 95.3 | 95.9 |
@@ -134,7 +132,7 @@ Points to note:
 |---|---|---|---|
 | no edges | 80.5 / 82.5 | 80.5 / 81.5 | 77.9 / 82.5 |
 | sequence-neighbour edges | 84.1 / 85.5 | 83.8 / 84.8 | 81.8 / 84.4 |
-| 8 Å contacts (original) | 84.9 / 85.8 | 86.1 / 85.5 | 84.1 / 83.5 |
+| 8 Å contacts (base) | 84.9 / 85.8 | 86.1 / 85.5 | 84.1 / 83.5 |
 | 8 Å contacts + geometry features | 84.5 / 86.1 | 84.3 / 85.8 | 83.3 / 85.3 |
 | geometry only, no amino acids | 43.7 / 44.3 | 43.4 / 43.1 | 44.2 / 42.8 |
 
@@ -144,7 +142,7 @@ Values are random split / homology-aware split test accuracy (%), mean over 5 se
   Adding edges brings it up to the composition level, but sequence-neighbour edges already do almost all of that.
   The 3D contacts add 0.3 to 2.3 points over the chain on the random split and nothing on the homology-aware
   split, so their contribution is small and close to the noise level.
-- Geometry features on top of the original features change nothing measurable.
+- Geometry features on top of the base features change nothing measurable.
 - **Geometry alone does carry some signal**: 43% against 25% chance. Part of it is probably confidence rather
   than shape: pLDDT is one of the 8 features, and *P. falciparum* models have clearly lower pLDDT (81.5 against
   88 to 91), which is also the class the geometry-only models recognise best (61 to 70% recall).
@@ -191,19 +189,6 @@ the GNNs, use.
 
 The remaining errors are mostly *K. pneumoniae* proteins predicted as another bacterium and the reverse.
 *P. falciparum*, the only eukaryote and the most extreme genome, is almost never confused.
-
-## Changes from the original project
-
-| Original (fall 2025) | Rebuild (December 2026) |
-|---|---|
-| GCN, GAT and GIN with different depths and training lengths; models picked by last-epoch validation accuracy | Same depth, width, optimiser and early stopping for all three; 5 seeds each |
-| GIN class and the evaluation and ensemble functions missing from every notebook | Full code in `src/protein_gnn` |
-| Random forest on mean node features as the only baseline | Composition, dipeptide and ESM-2 baselines |
-| Edge-removal ablation compared on different splits | All graph variants on the same splits, plus sequence-neighbour edges and a geometry-only variant |
-| Random split only | Random and homology-aware splits, with measured identity to the training set |
-| Conclusion: "spatial arrangement encodes critical evolutionary signals" | The signal is mostly amino-acid composition; 3D contacts add at most about two points over sequence-neighbour edges |
-| Lysine density maps from raw coordinates, mutual information on residue counts | Raw AlphaFold coordinates are not in a common frame, and counts depend on length, so these analyses were dropped. Replaced by per-protein frequencies and the GC analysis above. |
-| Report: proteins filtered to 15 < length < 1000 | The data contains 27 proteins longer than 1,000 residues; this filter was not applied. The rebuild keeps all 2,000 proteins. |
 
 ## Limitations
 
@@ -253,7 +238,7 @@ docs/figures/              figures in this README
 ## Authors
 
 [Büşra Şahin](https://github.com/busraa6) and [Gonca Kaplan](https://github.com/itu-itis23-kaplang22). The original project was a team assignment for YZV 413E at Istanbul Technical
-University; the rebuild was done by Büşra Şahin.
+University; this version was written by Büşra Şahin.
 
 ## License
 

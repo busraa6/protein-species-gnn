@@ -1,9 +1,9 @@
 """Protein-level features for the baselines and residue graphs for the GNNs.
 
-Graph nodes are residues with pLDDT >= 70 (as in the original project); edges join residues whose C-alpha atoms
+Graph nodes are residues with pLDDT >= 70 (the usual confidence cut-off for AlphaFold models); edges join residues whose C-alpha atoms
 are closer than 8 Å. Graph variants:
 
-  full       amino-acid one-hot + pLDDT, 8 Å contact edges              (the original setup)
+  full       amino-acid one-hot + pLDDT, 8 Å contact edges              (the base setup)
   no_edges   same node features, no edges                               (a GNN that can only see composition)
   chain      same node features, edges only between sequence neighbours (chain order without 3D contacts)
   geometry   no amino-acid identity: pLDDT and rotation-invariant geometry, 8 Å contact edges

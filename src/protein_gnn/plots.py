@@ -29,10 +29,10 @@ MAIN = ["composition + logistic", "composition + random forest", "dipeptide + lo
 NICE = {"composition + logistic": "amino-acid composition, logistic", "composition + random forest":
         "amino-acid composition, random forest", "dipeptide + logistic": "dipeptide composition, logistic",
         "esm2-35M + logistic": "ESM-2 35M embedding, logistic", "esm2-650M + logistic": "ESM-2 650M embedding, logistic",
-        "GCN full": "GCN (original features)", "GAT full": "GAT (original features)", "GIN full": "GIN (original features)",
+        "GCN full": "GCN (base features)", "GAT full": "GAT (base features)", "GIN full": "GIN (base features)",
         "GIN full_geo": "GIN (+ geometry features)", "GNN ensemble (GCN, GAT, GIN full)": "ensemble of the three GNNs",
         "all-model ensemble": "ensemble of all model types"}
-VARIANT_LABEL = {"no_edges": "no edges\n(composition only)", "chain": "chain edges\nonly", "full": "8 Å contacts\n(original)",
+VARIANT_LABEL = {"no_edges": "no edges\n(composition only)", "chain": "chain edges\nonly", "full": "8 Å contacts\n(base)",
                  "full_geo": "8 Å contacts\n+ geometry", "geometry": "geometry only,\nno amino acids"}
 
 
